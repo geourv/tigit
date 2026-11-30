@@ -14,7 +14,7 @@ manual_references: true
 
 Un indicador condensa dades per fer visible una situació, una diferència o una evolució que interessa comprendre. Pot ajudar a explicar a la ciutadania com canvia una comarca, permetre que una administració segueixi un objectiu, orientar la gestió d'una destinació o formular una pregunta de recerca. Quan exigeix un càlcul, l'operació és un mitjà i no la finalitat: la utilitat apareix quan la mesura es relaciona amb una pregunta, un territori, un període, un públic i una decisió.
 
-Aquest capítol amplia, per tant, la dimensió pràctica del llibre comarcal. Situa els indicadors dins de sistemes oficials, quadres de comandament i estudis científics com a base conceptual per calcular percentatges, ràtios i densitats. A continuació examina com es dissenyen i interpreten, i finalment aplica aquests criteris a la població i l'habitatge dels municipis del Tarragonès com a demostració docent. Cada trio seguirà el mateix recorregut amb el parell comarca–municipi que tingui assignat.
+Aquest capítol amplia, per tant, la dimensió pràctica del llibre comarcal. Situa els indicadors dins de sistemes oficials, quadres de comandament i estudis científics com a base conceptual per calcular percentatges, ràtios i densitats. A continuació examina com es dissenyen i interpreten, i finalment aplica aquests criteris a la població i l'habitatge dels municipis del Tarragonès com a demostració docent. Cada equip seguirà el mateix recorregut amb el parell comarca–municipi que tingui assignat.
 
 >>>>> En acabar el capítol, cal poder dissenyar, calcular, interpretar i validar indicadors territorials coherents amb una pregunta i amb les dades disponibles.
 >>>>>
