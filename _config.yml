@@ -62,6 +62,7 @@ exclude:
   - purgecss.config.js
   - README.md
   - sandbox/
+  - output/
   - tmp/
   - vendor
   - _site/

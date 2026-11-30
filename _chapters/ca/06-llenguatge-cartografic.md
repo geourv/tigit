@@ -665,13 +665,15 @@ El títol de cada mapa ocupa la cantonada superior esquerra amb un cos discret i
 
 ## Activitat: construir el mapa de context
 
-La pràctica construirà el **mapa de context** de la infografia territorial, encara sense aprofundir en la classificació temàtica. Mostrarà on se situa la comarca dins de la província de Tarragona i identificarà els seus municipis amb una jerarquia llegible. L'objectiu serà controlar escala, extensió, retolació, fonts i exportació; no convertir el mapa de localització en un segon mapa temàtic.
+La pràctica construirà el **mapa de context** de la infografia territorial, encara sense aprofundir en la classificació temàtica. Mostrarà on se situa la comarca dins de Catalunya i identificarà els seus municipis amb una jerarquia llegible. L'objectiu serà controlar escala, extensió, retolació, fonts i exportació; no convertir el mapa de localització en un segon mapa temàtic.
 
 L'activitat aplicarà aquests criteris a una composició de QGIS i conservarà una versió inicial i una de revisada. Les seccions següents concreten el projecte de partida, els noms dels fitxers, les comprovacions i les evidències; són passos del procediment, no objectius addicionals que calgui memoritzar.
 
 ### Entrades i mapes de context resultants
 
-Per al Tarragonès s'obrirà `qgis/tigit-05-integracio-sig.qgz` i es desarà la continuació com `qgis/tigit-06-llenguatge-cartografic.qgz`. El GeoPackage multiescala de l'ICGC proporcionarà municipis, comarca i província sense recrear ni tornar a descarregar les geometries. La capa comarcal filtrada, la unió municipal, el CRS, les rutes i els codis ja validats es conservaran dins del projecte, encara que el mapa de context no simbolitzi temàticament la unió. Natural Earth només s'afegirà si el producte necessita un localitzador europeu o mundial: no substituirà les divisions oficials del Tarragonès ni de Tarragona. L'amplada, l'altura, l'orientació, l'escala i l'espai que el mapa ocuparà a la infografia es fixaran i registraran com a paràmetres d'entrada de la composició.
+En la demostració del Tarragonès s'obrirà `qgis/tigit-05-integracio-sig.qgz` i es desarà la continuació com `qgis/tigit-06-llenguatge-cartografic.qgz`. El GeoPackage multiescala de l'ICGC proporcionarà municipis, comarca i província sense recrear ni tornar a descarregar les geometries. La capa comarcal filtrada, la unió municipal, el CRS, les rutes i els codis ja validats es conservaran dins del projecte, encara que el mapa de context no simbolitzi temàticament la unió. Natural Earth només s'afegirà si el producte necessita un localitzador europeu o mundial: no substituirà les divisions oficials del Tarragonès ni de Tarragona. L'amplada, l'altura, l'orientació, l'escala i l'espai que el mapa ocuparà a la infografia es fixaran i registraran com a paràmetres d'entrada de la composició.
+
+Els noms de fitxer i les capes que segueixen corresponen a la demostració docent. En els altres territoris s'adapten a la comarca i al municipi assignats i al context català o provincial pertinent.
 
 Es generaran dos PDF vectorials a `outputs/maps`: `context_tarragones_initial.pdf`, amb la primera composició completa, i `context_tarragones.pdf`, amb la versió revisada. El `README.md` en compararà els canvis a la mateixa mida final i registrarà per separat el període 2021 dels indicadors del projecte i la versió ICGC de 2026 de la geometria. El mapa revisat serà una entrada explícita de la cartografia temàtica i de la infografia territorial final.
 
@@ -681,7 +683,7 @@ Es generaran dos PDF vectorials a `outputs/maps`: `context_tarragones_initial.pd
 2. afegir un marc principal amb l'extensió de la comarca i comprovar-ne l'escala;
 3. ordenar i estilitzar les capes perquè la comarca domini i el context quedi en segon terme;
 4. preparar la prova tipogràfica, registrar la família i configurar l'etiquetatge municipal amb variants reals;
-5. afegir un segon marc provincial només si millora la localització;
+5. afegir un segon marc de Catalunya o del context provincial pertinent només si millora la localització;
 6. completar títol, escala, orientació, fonts i crèdits després d'estabilitzar els marcs;
 7. exportar la versió inicial, obrir-la fora de QGIS, corregir la composició editable i, un cop corregida, generar la versió revisada.
 
@@ -691,7 +693,7 @@ El marc principal mostrarà els límits municipals de la comarca. L'extensió de
 
 Els municipis s'etiquetaran segons prioritats. Només es conservaran els noms que es puguin associar sense ambigüitat i llegir a la mida final. Si la composició no admet tots els topònims, la solució preferent serà reduir-ne el nombre o ajustar-ne la disposició, no fer-los tots igualment petits.
 
-El requadre de situació, més petit, podrà mostrar la comarca destacada dins de la província de Tarragona. La seva extensió, simbologia i títol han de deixar clar que compleix una funció de localització. No incorporarà detalls municipals, llegendes o fons que no contribueixin a aquesta funció.
+El requadre de situació, més petit, podrà mostrar la comarca destacada dins de Catalunya o, quan sigui útil, en el context provincial corresponent. La seva extensió, simbologia i títol han de deixar clar que compleix una funció de localització. No incorporarà detalls municipals, llegendes o fons que no contribueixin a aquesta funció.
 
 ### Completar i exportar la composició
 

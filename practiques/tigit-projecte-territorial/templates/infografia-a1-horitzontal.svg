@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     width="841mm" height="594mm" viewBox="0 0 841 594"
+     preserveAspectRatio="xMidYMid meet" version="1.1" xml:lang="ca"
+     font-family="DejaVu Sans, sans-serif" fill="#183c45"
+     role="img" aria-labelledby="titol-document descripcio-document">
+  <title id="titol-document">Plantilla buida A1 horitzontal d'infografia territorial TIGIT</title>
+  <desc id="descripcio-document">Plantilla editable de 841 × 594 mm, draft. Reprèn la paleta i les capes de l'original A3 sense modificar-lo. Composició horitzontal amb quatre mètriques, mapa dominant a l'esquerra amb localitzador integrat, gràfic i interpretació a la dreta. Marges de 30 mm, dotze columnes de 54,0833 mm i separacions de 12 mm. Tots els valors i textos entre claudàtors són camps per emplenar; no hi ha dades, mapes, gràfics o resultats resolts.</desc>
+  <metadata id="metadades">
+    <rdf:RDF>
+      <rdf:Description>
+        <dc:title>Plantilla inicial A1 horitzontal d'infografia territorial TIGIT</dc:title>
+        <dc:language>ca</dc:language>
+        <dc:description>Material docent buit, draft. Textos reals i formes editables per capes. Cal substituir camps i marcs amb evidències pròpies comprovades; ocultar la retícula auxiliar abans d'exportar.</dc:description>
+        <dc:source>infografia-a3.svg; SHA-256 2a998051b7699daefd77cad4e173b2be16fbdbecedbdb3adcaf40594e6a47c9a; original conservat sense canvis.</dc:source>
+        <dc:subject>Tècniques d'informació geogràfica i turística; 21224102; A1 horitzontal; plantilla buida editable</dc:subject>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview id="vista-document" pagecolor="#fffdf8"
+      inkscape:document-units="mm" inkscape:current-layer="capcalera"
+      showguides="true" showgrid="false">
+    <sodipodi:guide id="guia-marge-esquerre" position="30,0" orientation="1,0" inkscape:label="Marge esquerre · 30 mm"/>
+    <sodipodi:guide id="guia-columna-1-final" position="84.0833,0" orientation="1,0" inkscape:label="Final columna 1"/>
+    <sodipodi:guide id="guia-columna-2-inici" position="96.0833,0" orientation="1,0" inkscape:label="Inici columna 2"/>
+    <sodipodi:guide id="guia-columna-2-final" position="150.1667,0" orientation="1,0" inkscape:label="Final columna 2"/>
+    <sodipodi:guide id="guia-columna-3-inici" position="162.1667,0" orientation="1,0" inkscape:label="Inici columna 3"/>
+    <sodipodi:guide id="guia-columna-3-final" position="216.25,0" orientation="1,0" inkscape:label="Final columna 3"/>
+    <sodipodi:guide id="guia-columna-4-inici" position="228.25,0" orientation="1,0" inkscape:label="Inici columna 4"/>
+    <sodipodi:guide id="guia-columna-4-final" position="282.3333,0" orientation="1,0" inkscape:label="Final columna 4"/>
+    <sodipodi:guide id="guia-columna-5-inici" position="294.3333,0" orientation="1,0" inkscape:label="Inici columna 5"/>
+    <sodipodi:guide id="guia-columna-5-final" position="348.4167,0" orientation="1,0" inkscape:label="Final columna 5"/>
+    <sodipodi:guide id="guia-columna-6-inici" position="360.4167,0" orientation="1,0" inkscape:label="Inici columna 6"/>
+    <sodipodi:guide id="guia-columna-6-final" position="414.5,0" orientation="1,0" inkscape:label="Final columna 6"/>
+    <sodipodi:guide id="guia-columna-7-inici" position="426.5,0" orientation="1,0" inkscape:label="Inici columna 7"/>
+    <sodipodi:guide id="guia-columna-7-final" position="480.5833,0" orientation="1,0" inkscape:label="Final columna 7"/>
+    <sodipodi:guide id="guia-columna-8-inici" position="492.5833,0" orientation="1,0" inkscape:label="Inici columna 8"/>
+    <sodipodi:guide id="guia-columna-8-final" position="546.6667,0" orientation="1,0" inkscape:label="Final columna 8"/>
+    <sodipodi:guide id="guia-columna-9-inici" position="558.6667,0" orientation="1,0" inkscape:label="Inici columna 9"/>
+    <sodipodi:guide id="guia-columna-9-final" position="612.75,0" orientation="1,0" inkscape:label="Final columna 9"/>
+    <sodipodi:guide id="guia-columna-10-inici" position="624.75,0" orientation="1,0" inkscape:label="Inici columna 10"/>
+    <sodipodi:guide id="guia-columna-10-final" position="678.8333,0" orientation="1,0" inkscape:label="Final columna 10"/>
+    <sodipodi:guide id="guia-columna-11-inici" position="690.8333,0" orientation="1,0" inkscape:label="Inici columna 11"/>
+    <sodipodi:guide id="guia-columna-11-final" position="744.9167,0" orientation="1,0" inkscape:label="Final columna 11"/>
+    <sodipodi:guide id="guia-columna-12-inici" position="756.9167,0" orientation="1,0" inkscape:label="Inici columna 12"/>
+    <sodipodi:guide id="guia-marge-dret" position="811,0" orientation="1,0" inkscape:label="Marge dret · 30 mm"/>
+    <sodipodi:guide id="guia-marge-superior" position="0,564" orientation="0,1" inkscape:label="Marge superior · 30 mm"/>
+    <sodipodi:guide id="guia-marge-inferior" position="0,30" orientation="0,1" inkscape:label="Marge inferior · 30 mm"/>
+    <sodipodi:guide id="guia-capcalera" position="0,484" orientation="0,1" inkscape:label="Final capçalera"/>
+    <sodipodi:guide id="guia-panells" position="0,368" orientation="0,1" inkscape:label="Inici mapa i gràfic"/>
+    <sodipodi:guide id="guia-lectura" position="0,192" orientation="0,1" inkscape:label="Inici interpretació i límit"/>
+    <sodipodi:guide id="guia-fonts" position="0,88" orientation="0,1" inkscape:label="Inici fonts"/>
+  </sodipodi:namedview>
+
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="01 · Paper: fons opac" sodipodi:insensitive="true">
+    <rect id="fons-paper" x="-1" y="-1" width="843" height="596" fill="#fffdf8"/>
+  </g>
+
+  <g id="capcalera" inkscape:groupmode="layer" inkscape:label="02 · Títol, pregunta i àmbit">
+    <text id="marca-plantilla" x="30" y="42" font-size="6.3" font-weight="700" letter-spacing="0.5" fill="#236b73">PLANTILLA BUIDA · TIGIT</text>
+    <text id="format-document" x="811" y="42" font-size="6.3" text-anchor="end" fill="#52686e">A1 HORITZONTAL · 841 × 594 mm</text>
+    <text id="titol-infografia" x="30" y="76" font-size="22" font-weight="700">[Títol de la infografia]</text>
+    <text id="pregunta-territorial" x="30" y="98" font-size="10">[Pregunta territorial en una frase]</text>
+    <text id="ambit-i-periode" x="811" y="98" font-size="7.5" text-anchor="end" fill="#52686e">Municipi: [nom] · Comarca: [nom] · Període: [any]</text>
+    <path id="separador-capcalera" d="M 30,110 H 811" fill="none" stroke="#183c45" stroke-width="0.7"/>
+  </g>
+
+  <g id="metriques" inkscape:groupmode="layer" inkscape:label="03 · Mètriques: valors, unitats i referències">
+    <g id="metrica-1" inkscape:label="Mètrica 1 · camp buit">
+      <rect id="fons-metrica-1" x="30" y="128" width="186.25" height="60" rx="2" fill="#eef3f2"/>
+      <text id="valor-metrica-1" x="40" y="151" font-size="16" font-weight="700">[Valor · unitat]</text>
+      <text id="etiqueta-metrica-1" x="40" y="167" font-size="7">[Nom de la mètrica]</text>
+      <text id="font-metrica-1" x="40" y="180" font-size="5.8" fill="#52686e">[Àmbit · any · referència]</text>
+    </g>
+    <g id="metrica-2" inkscape:label="Mètrica 2 · camp buit">
+      <rect id="fons-metrica-2" x="228.25" y="128" width="186.25" height="60" rx="2" fill="#eef3f2"/>
+      <text id="valor-metrica-2" x="238.25" y="151" font-size="16" font-weight="700">[Valor · unitat]</text>
+      <text id="etiqueta-metrica-2" x="238.25" y="167" font-size="7">[Nom de la mètrica]</text>
+      <text id="font-metrica-2" x="238.25" y="180" font-size="5.8" fill="#52686e">[Àmbit · any · referència]</text>
+    </g>
+    <g id="metrica-3" inkscape:label="Mètrica 3 · camp buit">
+      <rect id="fons-metrica-3" x="426.5" y="128" width="186.25" height="60" rx="2" fill="#eef3f2"/>
+      <text id="valor-metrica-3" x="436.5" y="151" font-size="16" font-weight="700">[Valor · unitat]</text>
+      <text id="etiqueta-metrica-3" x="436.5" y="167" font-size="7">[Nom de la mètrica]</text>
+      <text id="font-metrica-3" x="436.5" y="180" font-size="5.8" fill="#52686e">[Àmbit · any · referència]</text>
+    </g>
+    <g id="metrica-4" inkscape:label="Mètrica 4 · camp buit">
+      <rect id="fons-metrica-4" x="624.75" y="128" width="186.25" height="60" rx="2" fill="#eef3f2"/>
+      <text id="valor-metrica-4" x="634.75" y="151" font-size="16" font-weight="700">[Valor · unitat]</text>
+      <text id="etiqueta-metrica-4" x="634.75" y="167" font-size="7">[Nom de la mètrica]</text>
+      <text id="font-metrica-4" x="634.75" y="180" font-size="5.8" fill="#52686e">[Àmbit · any · referència]</text>
+    </g>
+  </g>
+
+  <g id="mapa-principal" inkscape:groupmode="layer" inkscape:label="04 · Mapa principal: peça vectorial">
+    <text id="encapcalament-mapa" x="30" y="211" font-size="7" font-weight="700" letter-spacing="0.4" fill="#236b73">01 · DISTRIBUCIÓ TERRITORIAL</text>
+    <g id="camp-mapa-principal" inkscape:label="Camp per substituir amb el mapa exportat">
+      <rect id="marc-mapa" x="30" y="226" width="450.5833" height="252" rx="2" fill="#eef3f2" stroke="#91afb0" stroke-width="0.6" stroke-dasharray="4,3"/>
+      <text id="indicacio-mapa" x="255.2917" y="307" font-size="13" text-anchor="middle" font-weight="700" fill="#52686e">[Mapa principal]</text>
+      <text id="indicacio-format-mapa" x="255.2917" y="330" font-size="8" text-anchor="middle" fill="#52686e">SVG o PDF vectorial exportat de QGIS</text>
+      <text id="indicacio-proporcio-mapa" x="255.2917" y="348" font-size="7" text-anchor="middle" fill="#52686e">[Indicador · unitat · any · escala]</text>
+      <rect id="marc-llegenda" x="44" y="413" width="200" height="40" fill="#fffdf8" stroke="#c7d4d2" stroke-width="0.5"/>
+      <text id="camp-llegenda" x="54" y="438" font-size="7" fill="#52686e">[Llegenda: classes i unitats]</text>
+    </g>
+    <text id="peu-mapa" x="30" y="493" font-size="6" fill="#52686e">[Font estadística · període] · [Font cartogràfica · edició]</text>
+  </g>
+
+  <g id="localitzador" inkscape:groupmode="layer" inkscape:label="05 · Localitzador: integrat al mapa">
+    <g id="camp-localitzador" inkscape:label="Camp per substituir amb el mapa de situació">
+      <rect id="marc-localitzador" x="340" y="377" width="126" height="84" rx="2" fill="#fffdf8" stroke="#91afb0" stroke-width="0.6"/>
+      <text id="indicacio-localitzador" x="403" y="403" font-size="8" text-anchor="middle" font-weight="700" fill="#52686e">[Localitzador]</text>
+      <text id="indicacio-situacio" x="403" y="422" font-size="6.3" text-anchor="middle" fill="#52686e">[Mapa de situació]</text>
+      <text id="camp-territori-destacat" x="403" y="445" font-size="6" text-anchor="middle" fill="#52686e">[Territori destacat]</text>
+    </g>
+  </g>
+
+  <g id="grafic" inkscape:groupmode="layer" inkscape:label="06 · Gràfic: comparació vectorial">
+    <text id="encapcalament-grafic" x="492.5833" y="211" font-size="7" font-weight="700" letter-spacing="0.4" fill="#236b73">02 · COMPARACIÓ</text>
+    <g id="camp-grafic" inkscape:label="Camp per substituir amb el gràfic exportat">
+      <rect id="marc-grafic" x="492.5833" y="226" width="318.4167" height="146" rx="2" fill="#eef3f2" stroke="#91afb0" stroke-width="0.6" stroke-dasharray="4,3"/>
+      <text id="indicacio-grafic" x="651.7917" y="280" font-size="12" text-anchor="middle" font-weight="700" fill="#52686e">[Gràfic vectorial]</text>
+      <text id="indicacio-format-grafic" x="651.7917" y="303" font-size="7" text-anchor="middle" fill="#52686e">[Valors · etiquetes · eixos · unitats]</text>
+      <text id="indicacio-origen-grafic" x="651.7917" y="323" font-size="6.3" text-anchor="middle" fill="#52686e">SVG o PDF · gràfic editable al llibre</text>
+    </g>
+    <text id="peu-grafic" x="492.5833" y="387" font-size="6" fill="#52686e">[Variable · territori · període · font]</text>
+  </g>
+
+  <g id="lectura-resultats" inkscape:groupmode="layer" inkscape:label="07 · Interpretació i limitació">
+    <text id="encapcalament-lectura" x="492.5833" y="411" font-size="6.5" font-weight="700" fill="#236b73">LECTURA DELS RESULTATS</text>
+    <text id="resultat-principal" x="492.5833" y="432" font-size="8.5" font-weight="700">[Resultat principal]</text>
+    <text id="interpretacio" x="492.5833" y="452" font-size="8">
+      <tspan x="492.5833" dy="0">[Observació i interpretació</tspan>
+      <tspan x="492.5833" dy="13">sostingudes per les peces.]</tspan>
+    </text>
+    <rect id="fons-limitacio" x="703.5" y="402" width="107.5" height="76" rx="2" fill="#f3ecdf"/>
+    <text id="encapcalament-limitacio" x="713.5" y="420" font-size="6" font-weight="700" fill="#66563d">LÍMIT DE LA LECTURA</text>
+    <text id="limitacio" x="713.5" y="440" font-size="7" fill="#66563d">
+      <tspan x="713.5" dy="0">[Què no permet</tspan>
+      <tspan x="713.5" dy="12">afirmar aquesta</tspan>
+      <tspan x="713.5" dy="12">evidència?]</tspan>
+    </text>
+  </g>
+
+  <g id="fonts-i-credits" inkscape:groupmode="layer" inkscape:label="08 · Fonts, períodes i autoria">
+    <path id="separador-fonts" d="M 30,506 H 811" fill="none" stroke="#c7d4d2" stroke-width="0.6"/>
+    <text id="encapcalament-fonts" x="30" y="524" font-size="7" font-weight="700" letter-spacing="0.4" fill="#236b73">FONTS I PERÍODES</text>
+    <text id="font-estadistica" x="30" y="538" font-size="6">Dades: [productor i origen · taula · any · unitat · URL o identificador]</text>
+    <text id="font-geometria" x="30" y="551" font-size="6">Geometria: [productor · edició · llicència] · Notes: [revisió o límit pertinent]</text>
+    <text id="autoria-i-credits" x="30" y="564" font-size="6">Autoria: [equip] · Elaboració: [data] · Crèdits: [atribucions]</text>
+  </g>
+
+  <g id="guies-reticula" inkscape:groupmode="layer" inkscape:label="09 · Guies: dotze columnes (ocultes)"
+      style="display:none" sodipodi:insensitive="true">
+    <g id="columnes" fill="#236b73" fill-opacity="0.12">
+      <rect id="columna-1" x="30" y="30" width="54.0833" height="534"/>
+      <rect id="columna-2" x="96.0833" y="30" width="54.0833" height="534"/>
+      <rect id="columna-3" x="162.1667" y="30" width="54.0833" height="534"/>
+      <rect id="columna-4" x="228.25" y="30" width="54.0833" height="534"/>
+      <rect id="columna-5" x="294.3333" y="30" width="54.0833" height="534"/>
+      <rect id="columna-6" x="360.4167" y="30" width="54.0833" height="534"/>
+      <rect id="columna-7" x="426.5" y="30" width="54.0833" height="534"/>
+      <rect id="columna-8" x="492.5833" y="30" width="54.0833" height="534"/>
+      <rect id="columna-9" x="558.6667" y="30" width="54.0833" height="534"/>
+      <rect id="columna-10" x="624.75" y="30" width="54.0833" height="534"/>
+      <rect id="columna-11" x="690.8333" y="30" width="54.0833" height="534"/>
+      <rect id="columna-12" x="756.9167" y="30" width="54.0833" height="534"/>
+    </g>
+    <rect id="area-util" x="30" y="30" width="781" height="534" fill="none" stroke="#236b73" stroke-width="0.5"/>
+  </g>
+</svg>

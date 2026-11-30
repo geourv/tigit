@@ -399,11 +399,11 @@ Les ortofotos o altres ràsters poden aportar context al projecte comarcal, per�
 
 ## Activitat prèvia: llegir coordenades en una taula
 
-L'activitat s'inicia a Calc o Excel amb la inspecció del CSV del Directori de centres educatius. En la demostració docent es filtrarà el curs 2025/2026 i el municipi de Vila-seca, codi `431711`, i es compararan quatre camps: coordenada UTM X, coordenada UTM Y, longitud i latitud. Cada trio aplicarà el mateix control al municipi assignat quan la font hi tingui registres; si no n'hi té, observarà la demostració sense presentar Vila-seca com a evidència pròpia. La font declara les coordenades UTM en ETRS89 / UTM zona 31N, `EPSG:25831`, i les geogràfiques en longitud i latitud. Aquesta informació forma part de la dada: els nombres no permeten crear punts correctes si s'ignoren l'ordre, les unitats o el CRS.
+L'activitat s'inicia a Calc o Excel amb la inspecció del CSV del Directori de centres educatius. En la demostració docent es filtrarà el curs 2025/2026 i el municipi de Vila-seca, codi `431711`, i es compararan quatre camps: coordenada UTM X, coordenada UTM Y, longitud i latitud. Cada equip aplicarà el mateix control al municipi assignat quan la font hi tingui registres; si no n'hi té, observarà la demostració sense presentar Vila-seca com a evidència pròpia. La font declara les coordenades UTM en ETRS89 / UTM zona 31N, `EPSG:25831`, i les geogràfiques en longitud i latitud. Aquesta informació forma part de la dada: els nombres no permeten crear punts correctes si s'ignoren l'ordre, les unitats o el CRS.
 
 La inspecció comprovarà que X i Y UTM tenen ordres de magnitud compatibles amb metres a Catalunya, mentre que longitud i latitud s'expressen en graus decimals. Es revisarà una fila coneguda, es comptaran coordenades buides o duplicades i s'anotarà que el punt representa l'entrada del centre, no tota la parcel·la ni la població atesa. Encara no es crearà cap geometria.
 
->>>>> En la demostració docent, aquesta activitat deixa preparada una taula de 17 centres de Vila-seca i una fitxa breu dels camps X/Y, les unitats, el CRS i les incidències detectades. L'evidència d'un trio, quan sigui possible, utilitzarà el seu municipi i registrarà el recompte real obtingut.
+>>>>> En la demostració docent, aquesta activitat deixa preparada una taula de 17 centres de Vila-seca i una fitxa breu dels camps X/Y, les unitats, el CRS i les incidències detectades. L'evidència d'un equip, quan sigui possible, utilitzarà el seu municipi i registrarà el recompte real obtingut.
 
 La captura de la demostració mostrarà al full de càlcul les columnes de codi, centre, UTM X/Y i longitud/latitud, amb el filtre de Vila-seca visible; una captura de l'estudiantat haurà de mostrar el municipi assignat. La fase d'integració SIG reutilitzarà exactament aquests camps al diàleg de text delimitat de QGIS i comprovarà que les dues parelles de coordenades produeixen punts coincidents.
 
@@ -417,7 +417,7 @@ L'espai de treball bàsic conté el llenç del mapa, el panell de capes, el nave
 
 L'activitat prepara una base espacial municipal fiable per continuar el projecte: la representació d'indicadors requereix comprovar la procedència, la geometria, els codis territorials i el sistema de referència de la capa, i distingir una assignació de CRS d'una reprojecció.
 
-Els noms Tarragonès i Vila-seca descriuen la demostració del professorat. Cada trio substituirà el territori, els codis, els recomptes i els noms dels fitxers pels del parell assignat i conservarà els mateixos controls.
+Els noms Tarragonès i Vila-seca descriuen la demostració del professorat. Cada equip substituirà el territori, els codis, els recomptes i els noms dels fitxers pels del parell assignat i conservarà els mateixos controls.
 
 >>>>> L'activitat produeix una base municipal traçable i validada que es conservarà en el projecte QGIS dels capítols següents.
 >>>>>
