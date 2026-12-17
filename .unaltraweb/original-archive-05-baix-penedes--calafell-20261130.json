@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5582760,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-baix-penedes--calafell-20261130-entrada.zip",
+    "sha256": "41bdf76a3b80c5e14336b0a12de3bbd77a4ab3e6e52e905322ed8ee3081e9fbf"
+  },
+  "archive_id": "tigit-05-baix-penedes--calafell-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 83612,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-penedes--calafell.json",
+        "sha256": "e7fcb6742b388218e94f98e1c5958ab1fae201ca9a0edefea425f2159a31d394"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 102517,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-penedes--calafell.dependencies.json",
+        "sha256": "07301c13a25a0454683211e69577f04f4db47c0fb63c0cbd589078f9d5ea9830"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 27318,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/baix-penedes--calafell/SHA256SUMS",
+        "sha256": "aeac54b76dd543015bba3a2b0437030ce32a6537e1b41a5df67bb8b7370383ad"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1403,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/baix-penedes--calafell-verification.json",
+        "sha256": "390b0039a25d22ef4bcdf9da0ef2a3bacc3bd34ee54e2e8c8112a033e8381347"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/baix-penedes--calafell/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "c870a4ee247b0afc9df67fd4ca5b5e964f2c027ed50ef1d96ee876510281c285"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-baix-penedes--calafell-20261130/aula-01"
+}

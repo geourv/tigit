@@ -1,0 +1,40 @@
+{
+  "kind": "unaltraweb.original-private-archive",
+  "schema_version": 1,
+  "purpose": "private-archive",
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tigit"
+  },
+  "archive_id": "tigit-initial-data",
+  "archive": {
+    "path": "assets/downloads/tigit-01-preparacio-dades-student.zip",
+    "sha256": "37a9db86a40813e82239b167c82f63d62147c26c8e61caa4133d00d413fddb53",
+    "bytes": 17807
+  },
+  "snapshot": "sandbox/original-archives/tigit-initial-data/private-pilot-01",
+  "classification": {
+    "kind": "data-archive",
+    "role": "student",
+    "language": "ca",
+    "human_approval": "unknown",
+    "native_reopen": "not-performed",
+    "scientific_validation": "not-performed",
+    "full_offline": "not-qualified"
+  },
+  "evidence": [],
+  "member_references": [
+    {
+      "role": "provenance",
+      "path": "tigit-projecte-territorial/README.md",
+      "sha256": "bafb41e0f2e16b5bbb69e3ba81f9632b6f94add53fa802916a49fb22ef828cbb"
+    },
+    {
+      "role": "metadata",
+      "path": "tigit-projecte-territorial/data/raw/README.md",
+      "sha256": "93e442ce074662d5c260816b9c13afd47f066d1b4461e1dcc95680ae650d1c12"
+    }
+  ],
+  "checksums": []
+}

@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5491715,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-barcelones--lhospitalet-de-llobregat-20261130-entrada.zip",
+    "sha256": "1c98593c95f63c8f83a93a0ff792e171c96d129054eaffd26b4d004bcba72d9b"
+  },
+  "archive_id": "tigit-05-barcelones--lhospitalet-de-llobregat-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 88381,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/barcelones--lhospitalet-de-llobregat.json",
+        "sha256": "153955efba268123f665b468e85c590a2587606019ed495e2e342f71e3c6a668"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 107725,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/barcelones--lhospitalet-de-llobregat.dependencies.json",
+        "sha256": "3f25110410f18acaad2e7e8a2c6b2c9464153f8ee0417208feabcc4c89bed477"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 29698,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/barcelones--lhospitalet-de-llobregat/SHA256SUMS",
+        "sha256": "5fb217cc1c10d4c3fb98bf3827cf52b4cd8491851f5606c1b0588f833fec7fd9"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1443,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/barcelones--lhospitalet-de-llobregat-verification.json",
+        "sha256": "cbd60240ddcf4acaeb4cca190088b1b922541773c607b93a7cd9e6c62f53e388"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/barcelones--lhospitalet-de-llobregat/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "a3778c44aed4a069b119c7d64f86ebe45044359e1333a6dfa79be5a86641d129"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-barcelones--lhospitalet-de-llobregat-20261130/aula-01"
+}

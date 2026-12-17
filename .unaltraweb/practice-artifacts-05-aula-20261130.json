@@ -1,0 +1,164 @@
+{
+  "kind": "unaltraweb.practice-artifact-storage",
+  "schema_version": 3,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tigit"
+  },
+  "publication": {
+    "kind": "gacontext.publication-policy",
+    "schema_version": 1,
+    "project_id": "tigit",
+    "default_target": "mega-private",
+    "targets": {
+      "mega-private": {
+        "driver": "s3",
+        "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+        "region": "eu-barcelona-1",
+        "bucket": "tigit",
+        "prefix": "practiques/ca",
+        "visibility": "private",
+        "audiences": ["private"],
+        "auth_ref": "tigit-s4-host"
+      }
+    }
+  },
+  "artifacts": {
+    "tigit-05-alt-camp--valls-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-alt-camp--valls-20261130/aula-01/receipt.json",
+      "receipt_sha256": "c1c03b2546e3ee50163d0fc988119ef364edd48b35dec168daecac0868c85dab",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-baix-camp--reus-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-baix-camp--reus-20261130/aula-01/receipt.json",
+      "receipt_sha256": "82c63a7a1a5931de24e14fcf615614ec300e5996825bb36c95ce600a88845de6",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-baix-camp--vinyols-i-els-arcs-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-baix-camp--vinyols-i-els-arcs-20261130/aula-01/receipt.json",
+      "receipt_sha256": "6f7150149bebb4202e5034493f6487f1ae9ce071179eadb7f38c827431db3078",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-baix-penedes--calafell-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-baix-penedes--calafell-20261130/aula-01/receipt.json",
+      "receipt_sha256": "284392019600c31df0886a7ef2a0c1d029a710f3e93c946b67798bb3c17d7f6a",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-barcelones--lhospitalet-de-llobregat-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-barcelones--lhospitalet-de-llobregat-20261130/aula-01/receipt.json",
+      "receipt_sha256": "00195f2ccfb91f687418069e69ecc9686c5e543a5e597602d9ea98a427c026dc",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-conca-de-barbera--montblanc-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-conca-de-barbera--montblanc-20261130/aula-01/receipt.json",
+      "receipt_sha256": "7f220f66e74cafa8ac21c3b66a85eaef7e566a78bf4a009f320dde54485ddc5f",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-garraf--cubelles-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-garraf--cubelles-20261130/aula-01/receipt.json",
+      "receipt_sha256": "6242448712d395c3ad0eaa15a4cb4c7858fbd229d9ce188776729749189abdaf",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-garraf--sitges-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-garraf--sitges-20261130/aula-01/receipt.json",
+      "receipt_sha256": "32365af9636f9f615a538af0795e0af051deec544e552e40ca9e2c51fa29a109",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-garrotxa--besalu-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-garrotxa--besalu-20261130/aula-01/receipt.json",
+      "receipt_sha256": "7bfb025332ddedf25d7240eb45af0b3cbd1308c629c4b5f0e7b864abdb5e685f",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-maresme--mataro-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-maresme--mataro-20261130/aula-01/receipt.json",
+      "receipt_sha256": "f78e78ada67a5cbebddd57a5231e03c46ff53593915394db19c04a735a0264d3",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-tarragones--salou-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-tarragones--salou-20261130/aula-01/receipt.json",
+      "receipt_sha256": "fab046433e673c4075cd6e144d0d7c2cde28fe6ab89b6281813067dc79bc1210",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-tarragones--tarragona-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-tarragones--tarragona-20261130/aula-01/receipt.json",
+      "receipt_sha256": "c0bcdfb1da31758ac52dc80123cb959608cd4b1795d4eeb555bbce5e82125658",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-tarragones--torredembarra-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-tarragones--torredembarra-20261130/aula-01/receipt.json",
+      "receipt_sha256": "516998b71e95fda5ea64400a5013d69c8a6b63644538e156d02d42a19519b55b",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-terra-alta--el-pinell-de-brai-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-terra-alta--el-pinell-de-brai-20261130/aula-01/receipt.json",
+      "receipt_sha256": "0be0018be1f4354c3f884ee1cf21d25c056d59c2c8e1d76c58d8a1db56b7b0c8",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-05-tarragones--vila-seca-docent-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-05-tarragones--vila-seca-docent-20261130/aula-01/receipt.json",
+      "receipt_sha256": "ac138d0b9731dc41bab7aec4b48a2e13303ce8427109613201952e51137d7df9",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    }
+  }
+}

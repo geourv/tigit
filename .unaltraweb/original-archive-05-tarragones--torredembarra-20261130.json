@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5671288,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-tarragones--torredembarra-20261130-entrada.zip",
+    "sha256": "bb295cf8343c799f07a64724358b36a659826773339cd60833a7ef4b49dedbdb"
+  },
+  "archive_id": "tigit-05-tarragones--torredembarra-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 84640,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--torredembarra.json",
+        "sha256": "9505cb29d7797135f5ee6216645bc24ee562b6aa7781837d9862d858b15eb8cc"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 103633,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--torredembarra.dependencies.json",
+        "sha256": "8b5edc25c6a64ace743a1655731f9c65bc6efe3d78e54bfd1177905650e56cdb"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 27828,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/tarragones--torredembarra/SHA256SUMS",
+        "sha256": "8b8535beee202e5254ff2d3e09497d4d7abed5ab9d3401cbf745b665bd852b25"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1412,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/tarragones--torredembarra-verification.json",
+        "sha256": "927ef7d1e414d3e19e76a1cda2573ea22671dfa8ecacdb7db11ff278560a8998"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/tarragones--torredembarra/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "b1a150f5f636caac0a7d67c841272c843d596dd2ba98dc8420d43e5e6b6c15ad"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-tarragones--torredembarra-20261130/aula-01"
+}

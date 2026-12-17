@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5772480,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-maresme--mataro-20261130-entrada.zip",
+    "sha256": "e8a5ab7a3a7c5ad91f780886cb18b0c9db2cfbb3f51edd9e43cb6c3f39e86642"
+  },
+  "archive_id": "tigit-05-maresme--mataro-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 81250,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/maresme--mataro.json",
+        "sha256": "11755e425468dd1ff102043922ae106c180a8bfb258cee631cd0d9b7af45afed"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 99913,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/maresme--mataro.dependencies.json",
+        "sha256": "2b07cdbc8aa160f85d276959bd7cbf70f817f1dc2f32f077111c6cd42763a917"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 26128,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/maresme--mataro/SHA256SUMS",
+        "sha256": "34b95c02a7851732c6487cf68283d44a67e5671a51c05c7c48ee445b00f94cdc"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1382,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/maresme--mataro-verification.json",
+        "sha256": "9d232eef1a433fd7cfce7c93d9b269879a986656cb1485bedb21febe8d96f12b"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/maresme--mataro/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "e030d6e56f76de12f0016443fd50d8a0e31ad5b685b2f2ac527ed2fb2d5ab76e"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-maresme--mataro-20261130/aula-01"
+}

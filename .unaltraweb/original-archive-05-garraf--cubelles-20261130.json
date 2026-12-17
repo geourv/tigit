@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5492376,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-garraf--cubelles-20261130-entrada.zip",
+    "sha256": "9576fb9fce2e04c88372da9126ca080061d1ee59e598f3512dfa053153e6fe2c"
+  },
+  "archive_id": "tigit-05-garraf--cubelles-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 81572,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garraf--cubelles.json",
+        "sha256": "7b857f48d7720e426c40729c37aad6f82ddd158d2b3b1fc8a7c6f5efd9468277"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 100285,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garraf--cubelles.dependencies.json",
+        "sha256": "b881eef994a6332c67dd61bcfa5929a56659e327df0edd5a4feea9b8902fcf1b"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 26298,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/garraf--cubelles/SHA256SUMS",
+        "sha256": "f2d68ea00e3700e3116a2d9839290d27aca818691718cdca992d4b5627a8223b"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1383,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/garraf--cubelles-verification.json",
+        "sha256": "62fa025fd9af05226de090242b03562bf852517ed9bc7d3de3e6440a49953e04"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/garraf--cubelles/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "1e37645c1a0776167a11ad38f429abf2da210a4803d865301adfadbeee4e576a"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-garraf--cubelles-20261130/aula-01"
+}

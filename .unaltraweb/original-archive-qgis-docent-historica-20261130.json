@@ -1,0 +1,100 @@
+{
+  "archive": {
+    "bytes": 2619859,
+    "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/qgis-vila-seca-demo-historica-base-editable.zip",
+    "sha256": "43d8b78ab45ed14578dcd6027f1e011319fb957bab4653721d004d5ff12d2d89"
+  },
+  "archive_id": "tigit-qgis-docent-historica-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "teacher",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 10564,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/inventory-docent-demo-historica.json",
+        "sha256": "5b7ce5a745bfc12ab043dde67a008b6e3c32769bdfb10b4bfb656c80bb2ea0f7"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 3055,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/archive-handoff.json",
+        "sha256": "9ecd1cb0a2d697a7410de224f43fcf4f147bbddcd459767263c6775f89cd4246"
+      },
+      "id": "handoff",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 37622,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/bundle.json",
+        "sha256": "8719b839d1071be858deed94fcce0e32e61f01f575d29c2b4f5e2d0ce5704eac"
+      },
+      "id": "historical-bundle",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 8244,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/payload/controls/calculation.json",
+        "sha256": "eacdf77a438e1ebb0736e73fccf4218700030ed5c6261cad945f91ce3ec746f9"
+      },
+      "id": "historical-calculation",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 167113,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/payload/controls/offline-reopen.json",
+        "sha256": "99a87198e2597f3182bd1a4848ef31a6c2e4b2d377674417213b0f7c151cb17a"
+      },
+      "id": "historical-reopen",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 4711,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/docent-demo-historica/practice-check.completedprocess.json",
+        "sha256": "8821eeb34701bb4e353ba86dc747dac245fffb5fe5c7ba9b2208a0e4be940cac"
+      },
+      "id": "historical-selection-check",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 1942,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/qgis-reus-archive-20261130/docent/SHA256SUMS",
+        "sha256": "b94e1d0d391e29e0def846b3e4c1acd8f391487b17f5794435d0dc7d93b16e96"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-qgis-docent-historica-20261130/reus-01"
+}

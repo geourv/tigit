@@ -1,0 +1,47 @@
+{
+  "kind": "unaltraweb.practice-artifact-storage",
+  "schema_version": 3,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tigit"
+  },
+  "publication": {
+    "kind": "gacontext.publication-policy",
+    "schema_version": 1,
+    "project_id": "tigit",
+    "default_target": "mega-private",
+    "targets": {
+      "mega-private": {
+        "driver": "s3",
+        "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+        "region": "eu-barcelona-1",
+        "bucket": "tigit",
+        "prefix": "practiques/ca",
+        "visibility": "private",
+        "audiences": ["private"],
+        "auth_ref": "tigit-s4-host"
+      }
+    }
+  },
+  "artifacts": {
+    "tigit-qgis-base-historica-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-qgis-base-historica-20261130/reus-01/receipt.json",
+      "receipt_sha256": "cd6642f4a7edf75ed80352dab5e070c48318f276495a7ac1fe83ba59178b7c4b",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "tigit-qgis-docent-historica-20261130": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-qgis-docent-historica-20261130/reus-01/receipt.json",
+      "receipt_sha256": "de179e751e28201fb1c1f327b2240b8b2a26bbd9746f7b250f621b9173f51641",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5538635,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-terra-alta--el-pinell-de-brai-20261130-entrada.zip",
+    "sha256": "9eee9cb383c16e739b7b04bbe5dada53d4de3bc41770f955a280bb07a6a6ea71"
+  },
+  "archive_id": "tigit-05-terra-alta--el-pinell-de-brai-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 85995,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/terra-alta--el-pinell-de-brai.json",
+        "sha256": "1b688a9cc340aa3e317c8675957af1205a2c1368c6fead204aa682fe7ac51137"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 105121,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/terra-alta--el-pinell-de-brai.dependencies.json",
+        "sha256": "830da83d42ca911b7a97e0bc2314a9ea0c3d8b39eb6cd75efdc7aa5ab65fc9fc"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 28508,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/terra-alta--el-pinell-de-brai/SHA256SUMS",
+        "sha256": "fc7cab38922382fa96dec421d2f146220fee7894f680528dca4fddfa64c33738"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1424,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/terra-alta--el-pinell-de-brai-verification.json",
+        "sha256": "0033b8035dd27511445f353723ebfac146e0761c22a5114bb222b0ded47f7c2d"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/terra-alta--el-pinell-de-brai/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "0e45e9490d57b4565dfb0869b9688985b72ee04ad166d2fddfb79e853859a42c"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-terra-alta--el-pinell-de-brai-20261130/aula-01"
+}

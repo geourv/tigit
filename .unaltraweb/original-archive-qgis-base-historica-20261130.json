@@ -1,0 +1,100 @@
+{
+  "archive": {
+    "bytes": 61197,
+    "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/qgis-tarragones-base-historica-sense-habitatge.zip",
+    "sha256": "75e93eb44358fad2633702978dc521920cf8e07f0045d8d616bb1984e2a9ea6f"
+  },
+  "archive_id": "tigit-qgis-base-historica-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 5961,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/inventory-alumnat-base-historica.json",
+        "sha256": "63537bb7cfd66d48c61112bf45d1417c9b498d9a5b0aa6aeeb915361d1de3e84"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 3055,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/archive-handoff.json",
+        "sha256": "9ecd1cb0a2d697a7410de224f43fcf4f147bbddcd459767263c6775f89cd4246"
+      },
+      "id": "handoff",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 37622,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/bundle.json",
+        "sha256": "8719b839d1071be858deed94fcce0e32e61f01f575d29c2b4f5e2d0ce5704eac"
+      },
+      "id": "historical-bundle",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 8244,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/payload/controls/calculation.json",
+        "sha256": "eacdf77a438e1ebb0736e73fccf4218700030ed5c6261cad945f91ce3ec746f9"
+      },
+      "id": "historical-calculation",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 167113,
+        "path": "sandbox/practiques/tigit-projecte-territorial/0.1.0/ca/run05-rebut-20261110/payload/controls/offline-reopen.json",
+        "sha256": "99a87198e2597f3182bd1a4848ef31a6c2e4b2d377674417213b0f7c151cb17a"
+      },
+      "id": "historical-reopen",
+      "role": "provenance"
+    },
+    {
+      "file": {
+        "bytes": 4562,
+        "path": "sandbox/practiques/tigit-projecte-territorial/reus-qgis-20261130-01/archives/alumnat-base-historica/practice-check.completedprocess.json",
+        "sha256": "579e2219527d50ad79deae51ec8adf4461b5caee980e298cc6d97c7a4ce628ab"
+      },
+      "id": "historical-selection-check",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 560,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/qgis-reus-archive-20261130/alumnat/SHA256SUMS",
+        "sha256": "ee89d01bb2f90c7783b0674419d5a2d1079e2dddd631485dd1787b5b512de823"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-qgis-base-historica-20261130/reus-01"
+}
