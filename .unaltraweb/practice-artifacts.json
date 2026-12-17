@@ -1,0 +1,38 @@
+{
+  "kind": "unaltraweb.practice-artifact-storage",
+  "schema_version": 3,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/tigit"
+  },
+  "publication": {
+    "kind": "gacontext.publication-policy",
+    "schema_version": 1,
+    "project_id": "tigit",
+    "default_target": "mega-private",
+    "targets": {
+      "mega-private": {
+        "driver": "s3",
+        "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+        "region": "eu-barcelona-1",
+        "bucket": "tigit",
+        "prefix": "practiques/ca",
+        "visibility": "private",
+        "audiences": ["private"],
+        "auth_ref": "tigit-s4-host"
+      }
+    }
+  },
+  "artifacts": {
+    "tigit-initial-data": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/original-archives/tigit-initial-data/private-pilot-01/receipt.json",
+      "receipt_sha256": "d196851cc76f7bce0014e3f67b0b3da4c557fa658fc445a8048b7110c1f39862",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    }
+  }
+}

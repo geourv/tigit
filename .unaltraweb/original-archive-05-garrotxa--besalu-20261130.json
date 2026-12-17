@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5628850,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-garrotxa--besalu-20261130-entrada.zip",
+    "sha256": "6bb0d34d72fb1465d34f937d411e0705795f42e65985bcf7114adb0625b5b567"
+  },
+  "archive_id": "tigit-05-garrotxa--besalu-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 81581,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garrotxa--besalu.json",
+        "sha256": "67131722c0bbb56baed2191e7439a5e8e45fa6afbaf503c8526389e36250358f"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 100285,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garrotxa--besalu.dependencies.json",
+        "sha256": "4db57264ae9b3529e54127de2be66faa513eaad7a780b64a901808ab2f278edd"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 26298,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/garrotxa--besalu/SHA256SUMS",
+        "sha256": "42706aaf0745daaf1b4f7ecb3e0c966ffafee00564bd38c6f90d4641b0e3431a"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1385,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/garrotxa--besalu-verification.json",
+        "sha256": "beefbab48412e9110932893c5e9016fc7d82d5d86a87d9abfe1028e14bc1fd9d"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/garrotxa--besalu/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "39f224be3d0d1b2f5718914f73fac81cd81b0f3e1362c449cbf1d5710e1d3279"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-garrotxa--besalu-20261130/aula-01"
+}

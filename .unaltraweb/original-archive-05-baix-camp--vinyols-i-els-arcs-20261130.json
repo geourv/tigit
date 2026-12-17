@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5718169,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-baix-camp--vinyols-i-els-arcs-20261130-entrada.zip",
+    "sha256": "fec69929c54c41e6688b9cbab3b6b27679a90e39ed4da4ef990ca1e3024e2417"
+  },
+  "archive_id": "tigit-05-baix-camp--vinyols-i-els-arcs-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 86005,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-camp--vinyols-i-els-arcs.json",
+        "sha256": "a108b4d16f9a5deb77c07827fb52015dd55e5556bbf8ceae05aba0db29af84a9"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 105121,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-camp--vinyols-i-els-arcs.dependencies.json",
+        "sha256": "6a09c356925e2df642233fc4a053464f5a71df627e55b505c14f1c96b215a8b0"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 28508,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/baix-camp--vinyols-i-els-arcs/SHA256SUMS",
+        "sha256": "e9e164d1fcee8d30fe271944ff817f05f5a50c1852859684846869f67990d391"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1424,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/baix-camp--vinyols-i-els-arcs-verification.json",
+        "sha256": "af4d48960497a131e8bfaa8742e87584f75cb4b53f3885143dd07f2052e6c4b9"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/baix-camp--vinyols-i-els-arcs/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "e9521ff214efc0f5ef91d48697c479990006310ad590e051244e2f180116c4f7"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-baix-camp--vinyols-i-els-arcs-20261130/aula-01"
+}

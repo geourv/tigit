@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5713226,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-baix-camp--reus-20261130-entrada.zip",
+    "sha256": "10fb5aa5a885749a2aed6682af91daecccca271de54184a785bb4dc9e2beb588"
+  },
+  "archive_id": "tigit-05-baix-camp--reus-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 81243,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-camp--reus.json",
+        "sha256": "5359a47c0d8dac59edd4259353df7bb71e7a6c2a4c805e8c532f83e2828e0623"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 99913,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/baix-camp--reus.dependencies.json",
+        "sha256": "ca675846f6df80436f95e156ca749ad91191a0a73e048a2b993321e61f3d6319"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 26128,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/baix-camp--reus/SHA256SUMS",
+        "sha256": "329d20fdc24cf805fd8f17c0b937eed3b6c06195e49ac1f0cb3c68c1da842ebb"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1382,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/baix-camp--reus-verification.json",
+        "sha256": "0ea0f5479af37a775e95f1208494e376c2fcf3abafacb14c0609faff35e3a2b8"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/baix-camp--reus/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "a4c4abefe6ae452d4b97778210fed170d261b675326a9e24baeb8537d05336e4"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-baix-camp--reus-20261130/aula-01"
+}

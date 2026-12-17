@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5670279,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-tarragones--tarragona-20261130-entrada.zip",
+    "sha256": "4c438b8ee24f871a1e40df907ff84e7e88c0ea3acdff208302554bc47007a143"
+  },
+  "archive_id": "tigit-05-tarragones--tarragona-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 83280,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--tarragona.json",
+        "sha256": "7f5ce2a0c75769ce24fabb7cbb08452028cf4193ae594ed7b359051a90d5d19d"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 102145,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--tarragona.dependencies.json",
+        "sha256": "4e250522c7d31032cbb482e88f6cc1a5ca51583b0de3d41254238566b3bc035c"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 27148,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/tarragones--tarragona/SHA256SUMS",
+        "sha256": "9efde216d3f762e52b09be3f2d7f28bcb3f823dc387fa4fcbffaf96dc528db1b"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1400,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/tarragones--tarragona-verification.json",
+        "sha256": "51d563e305bdbb88268501f7337b3a5557176697aebbd28cef5ca5cb12a5c28c"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/tarragones--tarragona/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "7236524c6b0ac355092b33aca2e6191a218a4fd66b6d2b580d16cc5d15027de5"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-tarragones--tarragona-20261130/aula-01"
+}

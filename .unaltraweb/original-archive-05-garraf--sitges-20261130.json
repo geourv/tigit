@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5491317,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-garraf--sitges-20261130-entrada.zip",
+    "sha256": "5f25768806014a35a49896c88d2fa528dede83c553149a4d33d7ebd8c3c42ad7"
+  },
+  "archive_id": "tigit-05-garraf--sitges-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 80892,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garraf--sitges.json",
+        "sha256": "803fe6532c87b17517c2dd13def0b27e8ed5a5d7b1f16642b81b9b09c9ac8b65"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 99541,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/garraf--sitges.dependencies.json",
+        "sha256": "3b4a3b965870ae29e72275f2d5c1af9a417501ef684cdf4f3753a1f51c00e0b2"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 25958,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/garraf--sitges/SHA256SUMS",
+        "sha256": "e57bdd660673f3d82664657f65f416078adef2e76deaac48f2a7c5646b24068f"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1377,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/garraf--sitges-verification.json",
+        "sha256": "5075385ef2788bf6c90acec500c9ee9ade586ccced60e084a768a089d53a26cf"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/garraf--sitges/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "41bc97de177741d22677aa1898a3bccacb192aba14241f904b31301f9087c567"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-garraf--sitges-20261130/aula-01"
+}

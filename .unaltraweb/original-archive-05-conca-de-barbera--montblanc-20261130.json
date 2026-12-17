@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5611946,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-conca-de-barbera--montblanc-20261130-entrada.zip",
+    "sha256": "4e0998ab21717ff7ff3d1dcf9002acf82dbf641aafe36693b4dad7515b5a5094"
+  },
+  "archive_id": "tigit-05-conca-de-barbera--montblanc-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 85313,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/conca-de-barbera--montblanc.json",
+        "sha256": "1b0c930bb2643ad83f309a2942f8874c7763cb7e3e4eecddc38222a571a3faac"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 104377,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/conca-de-barbera--montblanc.dependencies.json",
+        "sha256": "64dd45b1b182a8410471dd279a9914cea8939652cfdac22eb67ff9ea1c6fa824"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 28168,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/conca-de-barbera--montblanc/SHA256SUMS",
+        "sha256": "22067c0ed7296513d5a34a84d3ca1445c58ca005eb0e86a5f7b3770e7642333a"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1418,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/conca-de-barbera--montblanc-verification.json",
+        "sha256": "e0017d3f3257a1dd469a31869ddd8c92c0c643e20cf6c656e3d77ed3c4742086"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/conca-de-barbera--montblanc/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "3ee2a83258d5faf435ef5addc1d0f11bbb044eaa430273a8fceb5e2a4300bd21"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-conca-de-barbera--montblanc-20261130/aula-01"
+}

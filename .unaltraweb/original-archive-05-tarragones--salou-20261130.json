@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 5668035,
+    "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/archives/tigit-05-tarragones--salou-20261130-entrada.zip",
+    "sha256": "cb278f1d21be51866ab7b47f16b08eb5d9598a8a2a5246b46ca06c0a32599319"
+  },
+  "archive_id": "tigit-05-tarragones--salou-20261130",
+  "checksums": [
+    {
+      "base": "",
+      "path": "checksums",
+      "scope": "members",
+      "source": "evidence"
+    }
+  ],
+  "classification": {
+    "full_offline": "not-qualified",
+    "human_approval": "unknown",
+    "kind": "data-archive",
+    "language": "ca",
+    "native_reopen": "not-performed",
+    "role": "student",
+    "scientific_validation": "not-performed"
+  },
+  "consumer_repository": {
+    "host": "github.com",
+    "remote": "origin",
+    "repository": "geourv/tigit"
+  },
+  "evidence": [
+    {
+      "file": {
+        "bytes": 81919,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--salou.json",
+        "sha256": "3241ca911ed7ea9172375fd59c0aa7cf3392c32a73af5c89326596d68d95b92b"
+      },
+      "id": "selection",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 100657,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/tarragones--salou.dependencies.json",
+        "sha256": "f3cd4c370ea21627b576e4197b90d96da15236fd48162ae0fd975b27d76e6a2c"
+      },
+      "id": "dependencies",
+      "role": "metadata"
+    },
+    {
+      "file": {
+        "bytes": 26468,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/original-archive-checksums-20261130-01/tarragones--salou/SHA256SUMS",
+        "sha256": "fb8f25f5cc4112457f2369f3e4e66be16ebe1e22b5545cbd8c2da38866a60c29"
+      },
+      "id": "checksums",
+      "role": "checksums"
+    },
+    {
+      "file": {
+        "bytes": 1388,
+        "path": "sandbox/practiques/tigit-projecte-territorial/lliurament-aula-20261130-01/controls/web-host-zip-20261130-01/tarragones--salou-verification.json",
+        "sha256": "067d42572676eb5a55582d4271017cf0c68a183e815262d624f9a082b072c933"
+      },
+      "id": "manual-verification",
+      "role": "metadata"
+    }
+  ],
+  "kind": "unaltraweb.original-private-archive",
+  "member_references": [
+    {
+      "path": "alumnat/tarragones--salou/LLEGIU-ME.md",
+      "role": "provenance",
+      "sha256": "e81ed909b0c169aad390fe46a7527c5dfb7b7d213fd64ba91a34df3b447f938a"
+    }
+  ],
+  "purpose": "private-archive",
+  "schema_version": 1,
+  "snapshot": "sandbox/original-archives/tigit-05-tarragones--salou-20261130/aula-01"
+}
